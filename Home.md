@@ -1,3 +1,4 @@
+# Linux commands
 * **Empty files:** sudo truncate -s0 /var/log/btmp 
 * **Total disk space:** df -h
 * **Space recursively (one level, more readable):** sudo du -h --max-depth=1
@@ -5,3 +6,14 @@
 * **Compression:** tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 * **Expansion:** tar -xzvf archive.tar.gz
 * **scp recursively:** $ scp -r foo your_username@remotehost.edu:/some/remote/directory/bar
+
+# GIT
+
+https://git-scm.com/docs/git-credential-cache  
+https://stackoverflow.com/questions/14643308/git-force-user-and-password-prompt  
+https://stackoverflow.com/questions/13198143/how-do-i-disable-gits-credential-helper-for-a-single-repository/13203623#13203623
+
+## set credential cache for 20 seconds
+This command let a credential cache live for 20 seconds. If git commands are issued within the timeout, then a new 20 seconds timeout is issued. The meaning is that any git command "refreshes" the timeouts.
+
+git config --global credential.helper 'cache --timeout=20'
