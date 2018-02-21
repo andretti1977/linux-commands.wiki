@@ -17,3 +17,8 @@ https://stackoverflow.com/questions/13198143/how-do-i-disable-gits-credential-he
 This command let a credential cache live for 20 seconds. If git commands are issued within the timeout, then a new 20 seconds timeout is issued. The meaning is that any git command "refreshes" the timeouts.
 
 git config --global credential.helper 'cache --timeout=20'
+
+# SSH
+Per mantenere un keep alive, in ~/.ssh/config aggiungerele righe  
+ServerAliveInterval 20  
+ServerAliveCountMax 900  
