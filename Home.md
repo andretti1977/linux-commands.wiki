@@ -22,3 +22,6 @@ git config --global credential.helper 'cache --timeout=20'
 Per mantenere un keep alive, in ~/.ssh/config aggiungerele righe  
 ServerAliveInterval 20  
 ServerAliveCountMax 900  
+
+# OSX find process using port
+lsof -n -i4TCP:8100 | grep LISTEN
