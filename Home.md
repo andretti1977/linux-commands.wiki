@@ -18,6 +18,9 @@ This command let a credential cache live for 20 seconds. If git commands are iss
 
 git config --global credential.helper 'cache --timeout=20'
 
+git reset --hard origin/master (sorta di force override)  
+git remote prune origin --dry-run (indica quali eliminerebbe dei rami locali che non hanno più un remote, ma se il ramo era solo locale non lo elimina
+
 # SSH
 Per mantenere un keep alive, in ~/.ssh/config aggiungerele righe  
 ServerAliveInterval 20  
