@@ -28,3 +28,6 @@ public void allowHoldForMultipleOrdersWithFunds() {
   System.out.println("test is running");
 ```
 
+Interesting approach is the one linked here where you can define your own Runner, but it didn't work for me at first:
+
+https://stackoverflow.com/questions/19981659/create-own-test-annotation-for-junit
