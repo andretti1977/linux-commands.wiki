@@ -14,6 +14,9 @@ https://git-scm.com/docs/git-credential-cache
 https://stackoverflow.com/questions/14643308/git-force-user-and-password-prompt  
 https://stackoverflow.com/questions/13198143/how-do-i-disable-gits-credential-helper-for-a-single-repository/13203623#13203623
 
+## git reset origin to commit
+https://www.christianengvall.se/git-reset-origin-master-to-commit/
+
 ## set credential cache for 20 seconds
 This command let a credential cache live for 20 seconds. If git commands are issued within the timeout, then a new 20 seconds timeout is issued. The meaning is that any git command "refreshes" the timeouts.
 
