@@ -32,3 +32,6 @@ ServerAliveCountMax 900
 
 # OSX find process using port
 lsof -n -i4TCP:8100 | grep LISTEN
+
+# TimeMachine logs
+log show --predicate 'subsystem == "com.apple.TimeMachine"' --info --last 10m
