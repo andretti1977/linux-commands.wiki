@@ -12,7 +12,7 @@
 * **login as username:** su username
 * **sudo come root:** sudo -i
 * **whoami:** whoami
-* **swap files:** in generale fare riferimento a questa (guida)[https://linuxize.com/post/how-to-add-swap-space-on-ubuntu-18-04/]
+* **swap files:** in generale fare riferimento a questa [guida](https://linuxize.com/post/how-to-add-swap-space-on-ubuntu-18-04/)
 
 # GIT
 
