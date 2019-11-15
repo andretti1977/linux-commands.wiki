@@ -41,3 +41,15 @@ lsof -n -i4TCP:8100 | grep LISTEN
 
 # TimeMachine logs
 log show --predicate 'subsystem == "com.apple.TimeMachine"' --info --last 10m
+
+# GREP su listing di file
+show files whose names contain LMN2011  
+find /somedir -type f -print | grep 'LMN2011'
+
+Then you can search their content (case insensitive):
+
+find /somedir -type f -print | grep -i 'LMN2011' | xargs grep -i 'LMN20113456'
+
+If the paths can contain spaces, you should use the "zero end" feature:
+
+find /somedir -type f -print0 | grep -iz 'LMN2011' | xargs -0 grep -i 'LMN20113456'
