@@ -31,6 +31,10 @@ git config --global credential.helper 'cache --timeout=20'
 git reset --hard origin/master (sorta di force override)  
 git remote prune origin --dry-run (indica quali eliminerebbe dei rami locali che non hanno più un remote, ma se il ramo era solo locale non lo elimina
 
+## superare unrelated histories
+git branch --set-upstream-to=origin/master master (setta master to master)
+git pull --allow-unrelated-histories
+
 # SSH
 Per mantenere un keep alive, in ~/.ssh/config aggiungerele righe  
 ServerAliveInterval 20  
