@@ -47,6 +47,7 @@ lsof -n -i4TCP:8100 | grep LISTEN
 log show --predicate 'subsystem == "com.apple.TimeMachine"' --info --last 10m
 
 # GREP su listing di file
+vedi [https://stackoverflow.com/a/5914676/1723445](https://stackoverflow.com/a/5914676/1723445)
 show files whose names contain LMN2011  
 ```find /somedir -type f -print | grep 'LMN2011'```
 
