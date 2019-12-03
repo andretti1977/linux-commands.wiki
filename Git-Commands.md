@@ -1,0 +1,25 @@
+# GIT
+
+https://git-scm.com/docs/git-credential-cache  
+https://stackoverflow.com/questions/14643308/git-force-user-and-password-prompt  
+https://stackoverflow.com/questions/13198143/how-do-i-disable-gits-credential-helper-for-a-single-repository/13203623#13203623
+
+## git reset origin to commit
+https://www.christianengvall.se/git-reset-origin-master-to-commit/
+
+## set credential cache for 20 seconds
+This command let a credential cache live for 20 seconds. If git commands are issued within the timeout, then a new 20 seconds timeout is issued. The meaning is that any git command "refreshes" the timeouts.
+
+git config --global credential.helper 'cache --timeout=20'
+
+git reset --hard origin/master (sorta di force override)  
+git remote prune origin --dry-run (indica quali eliminerebbe dei rami locali che non hanno più un remote, ma se il ramo era solo locale non lo elimina
+
+## superare unrelated histories
+git branch --set-upstream-to=origin/master master (setta master to master)
+git pull --allow-unrelated-histories
+
+
+Risorsa interessante per creare un set di file a partire da un commit:
+
+https://tosbourn.com/using-git-to-create-an-archive-of-changed-files/
