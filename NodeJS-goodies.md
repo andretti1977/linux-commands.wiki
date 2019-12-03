@@ -13,3 +13,15 @@ https://interactjs.io/docs/
 # Dotenv gestione configurazioni
 
 https://www.npmjs.com/package/dotenv
+
+# Stopwords
+
+https://github.com/stopwords-iso/stopwords-it/blob/master/stopwords-it.json
+
+# Vertical timeline
+
+https://codyhouse.co/gem/vertical-timeline/
+
+# bassoon tracker (tracker audio amiga)
+
+https://github.com/steffest/BassoonTracker
