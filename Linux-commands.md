@@ -38,3 +38,9 @@ Then you can search their content (case insensitive):
 If the paths can contain spaces, you should use the "zero end" feature:
 
 ```find /somedir -type f -print0 | grep -iz 'LMN2011' | xargs -0 grep -i 'LMN20113456'```
+
+# HTOP #
+
+* Shift-F per pinnare processo
+* vedi [https://www.deonsworld.co.za/2012/12/20/understanding-and-using-htop-monitor-system-resources/](https://www.deonsworld.co.za/2012/12/20/understanding-and-using-htop-monitor-system-resources/) per eccellente spiegazione
+* RES è la memoria fisica consumata dal processo
