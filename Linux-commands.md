@@ -44,3 +44,13 @@ If the paths can contain spaces, you should use the "zero end" feature:
 * Shift-F per pinnare processo
 * vedi [https://www.deonsworld.co.za/2012/12/20/understanding-and-using-htop-monitor-system-resources/](https://www.deonsworld.co.za/2012/12/20/understanding-and-using-htop-monitor-system-resources/) per eccellente spiegazione
 * RES è la memoria fisica consumata dal processo
+
+# Less cheatsheet #
+* G: va alla fine del file
+* g: va all'inizio del file
+* /qualcosa: ricerca qualcosa
+* n: fatta una ricerca, va alla successiva occorrenza
+* N: fatta una ricerca, va alla precedente occorrenza
+* F: si mette in tail
+* d: scorre verso il basso il log di un tot di righe
+* u: scorre verso l'alto di un tot di righe
