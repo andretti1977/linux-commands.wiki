@@ -23,3 +23,11 @@ git pull --allow-unrelated-histories
 Risorsa interessante per creare un set di file a partire da un commit:
 
 https://tosbourn.com/using-git-to-create-an-archive-of-changed-files/
+
+## init e aggiunta remoto
+
+git init  
+git add --all  
+git commit -am "*the message*"  
+git remote add origin *url.git*  
+git push -u origin master
