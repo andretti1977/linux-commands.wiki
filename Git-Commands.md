@@ -20,9 +20,15 @@ git branch --set-upstream-to=origin/master master (setta master to master)
 git pull --allow-unrelated-histories
 
 
-Risorsa interessante per creare un set di file a partire da un commit:
+### Risorsa interessante per creare un set di file a partire da un commit:
 
 https://tosbourn.com/using-git-to-create-an-archive-of-changed-files/
+
+## differenza tra rami
+
+*fornisce nomi dei file modificati in differenza con percorsi relativi*  
+git diff --name-only feature/remove-nonce-check master
+
 
 ## init e aggiunta remoto
 
