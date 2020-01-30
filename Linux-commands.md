@@ -6,7 +6,7 @@
 * **Compression:** tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 * **Expansion:** tar -xzvf archive.tar.gz
 * **ONLY .GZ files expansion: gunzip file.gz
-* **scp recursively:** $ scp -r foo your_username@remotehost.edu:/some/remote/directory/bar
+* **scp recursively:** $ scp -r foo your_username@remotehost.edu:/some/remote/directory/bar (sorg -> dest)
 * **add user**: sudo adduser username
 * **add username to sudo group:** sudo usermod -aG sudo username
 * **login as username:** su username
