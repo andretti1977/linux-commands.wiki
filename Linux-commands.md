@@ -61,3 +61,10 @@ If the paths can contain spaces, you should use the "zero end" feature:
 wget --mirror --convert-links --page-requisites --no-parent --adjust-extension http://www.museosini.org
 
 Vedi [qui](https://gist.github.com/mikecrittenden/fe02c59fed1aeebd0a9697cf7e9f5c0c) per la spiegazione
+
+# Permessi e varie
+* `sudo -s` diventi root
+* edita il file `/etc/passwd` per assegnare una shell agli utenti (/bin/bash) o rimuoverla (/bin/false che non permette di loggarsi con quell'utente)
+* per loggarsi con un utente che non ha password prima gli assegni una bash e poi ci entri da root
+* `su - username` permette di loggarsi con quell'utente
+* `/etc/groups` per vedere i gruppi
