@@ -67,7 +67,7 @@ Vedi [qui](https://gist.github.com/mikecrittenden/fe02c59fed1aeebd0a9697cf7e9f5c
 * edita il file `/etc/passwd` per assegnare una shell agli utenti (/bin/bash) o rimuoverla (/bin/false che non permette di loggarsi con quell'utente)
 * per loggarsi con un utente che non ha password prima gli assegni una bash e poi ci entri da root
 * `su - username` permette di loggarsi con quell'utente
-* `/etc/groups` per vedere i gruppi
+* `/etc/group` per vedere i gruppi
 
 # Tunnel ssh
 
