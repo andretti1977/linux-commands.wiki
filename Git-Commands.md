@@ -19,6 +19,8 @@ git remote prune origin --dry-run (indica quali eliminerebbe dei rami locali che
 git branch --set-upstream-to=origin/master master (setta master to master)
 git pull --allow-unrelated-histories
 
+## git push force
+git push --force
 
 ### Risorsa interessante per creare un set di file a partire da un commit:
 
