@@ -77,3 +77,7 @@ Redirige il traffico della porta locale 3307 verso la 443 del server whatsmyipad
 
 In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 **Attenzione** non serve aprire la porta 3307 della macchina ponte perchè la 3307 è quella locale della macchina dove si lancia il comando ssh. Sulla macchina ponte ci si passa tramite ssh
+
+# Diff osx
+* `diff -rq folderpath1 folderpath2` diff su cartelle, ricorsivo, ma senza la differenza (riassunto)
+* `diff -b filepath1 filepath2` diff su file, senza tenere conto degli spazi
