@@ -80,4 +80,5 @@ In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 
 # Diff osx
 * `diff -rq folderpath1 folderpath2` diff su cartelle, ricorsivo, ma senza la differenza (riassunto)
+* `diff -rqb folderpath1 folderpath2` diff su cartelle, ricorsivo, senza tenere conto degli spazi, ma senza la differenza (riassunto)
 * `diff -b filepath1 filepath2` diff su file, senza tenere conto degli spazi
