@@ -82,3 +82,12 @@ In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 * `diff -rq folderpath1 folderpath2` diff su cartelle, ricorsivo, ma senza la differenza (riassunto)
 * `diff -rqb folderpath1 folderpath2` diff su cartelle, ricorsivo, senza tenere conto degli spazi, ma senza la differenza (riassunto)
 * `diff -b filepath1 filepath2` diff su file, senza tenere conto degli spazi
+
+# Switch versione java
+* installata da IntelliJ
+* ```/usr/libexec/java_home -V```per vedere le versioni disponibili
+* ``` export JAVA_HOME=`/usr/libexec/java_home -v 1.8.0_172` ``` per settare una versione (metti versione completa)
+* ``` java -version ``` per check versione attiva
+* [rif 1](https://medium.com/@devkosal/switching-java-jdk-versions-on-macos-80bc868e686a)
+* [rif 2](https://java.tutorials24x7.com/blog/how-to-switch-java-version-on-mac)
+* file di fattura sotto lavoro/fatture/prova ```java -jar fatture.jar port=9000```
