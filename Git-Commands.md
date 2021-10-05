@@ -39,3 +39,23 @@ git add --all
 git commit -am "*the message*"  
 git remote add origin *url.git*  
 git push -u origin master
+
+## cambio dei remote
+
+git remote set-url origin git@bitbucket.org:company/app.git
+
+## mantenere sessioni multiple verso stesso host (una chiave per determinato account)
+
+Editare il file ~/.ssh/config
+Creare una entry specifica per:
+```
+Host bitbucket.org-servizio
+  HostName bitbucket.org
+  User git
+  IdentityFile ~/.ssh/id_rsa_servizio
+```
+Poi clonare (o settare l'origin) come
+```
+git remote set-url origin git@bitbucket.org-servizio:company/app.git
+```
+In pratica nel config si è creato un alias all'hostname reale (bitbucket.org-servizio, ma potevo scrivere anche pippo) e questo viene usato per il clone o il set del remote
