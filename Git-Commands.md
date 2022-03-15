@@ -59,3 +59,8 @@ Poi clonare (o settare l'origin) come
 git remote set-url origin git@bitbucket.org-servizio:company/app.git
 ```
 In pratica nel config si è creato un alias all'hostname reale (bitbucket.org-servizio, ma potevo scrivere anche pippo) e questo viene usato per il clone o il set del remote
+
+## testare la chiave ssh usata (git, ma ssh anche)
+
+```ssh -v bitbucket.org-arstrends```
+Ti mostra cosa succede e se può loggarsi
