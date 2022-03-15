@@ -63,4 +63,5 @@ In pratica nel config si è creato un alias all'hostname reale (bitbucket.org-se
 ## testare la chiave ssh usata (git, ma ssh anche)
 
 ```ssh -v bitbucket.org-arstrends```
+
 Ti mostra cosa succede e se può loggarsi
