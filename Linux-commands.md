@@ -30,21 +30,21 @@ log show --predicate 'subsystem == "com.apple.TimeMachine"' --info --last 10m
 vedi [https://stackoverflow.com/a/5914676/1723445](https://stackoverflow.com/a/5914676/1723445)
 
 show files whose names contain LMN2011  
-```find /somedir -type f -print | grep 'contenutoLMN2011'```
+```find /somedir -type f -print | grep 'nomefileLMN2011'```
 
 Then you can search their content (case insensitive):
 
-```find /somedir -type f -print | grep -i 'contenutoLMN2011' | xargs grep -i 'nomefileLMN20113456'```
+```find /somedir -type f -print | grep -i 'nomefileLMN2011' | xargs grep -i 'contenutoLMN20113456'```
 
 If the paths can contain spaces, you should use the "zero end" feature:
 
-```find /somedir -type f -print0 | grep -iz 'contenutoLMN2011' | xargs -0 grep -i 'nomefileLMN20113456'```
+```find /somedir -type f -print0 | grep -iz 'nomefileLMN2011' | xargs -0 grep -i 'contenutoLMN20113456'```
 
 Per MotorK:
 
 ```
 cd /home/drivek/logs/motork-reporting/
-find . -type f -print | grep -i 'cosacercare' | xargs grep -i 'motork-reporting.log.2022-'
+find . -type f -print | grep -i 'motork-reporting.log.2022-' | xargs grep -i 'cosacercare'
 ```
 
 # HTOP #
