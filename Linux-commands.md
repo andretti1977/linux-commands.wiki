@@ -81,7 +81,10 @@ Vedi [qui](https://gist.github.com/mikecrittenden/fe02c59fed1aeebd0a9697cf7e9f5c
 
 `ssh -L 3307:whatismyipaddress.com:443 utente@ipmacchinaponte`
 
-Redirige il traffico della porta locale 3307 verso la 443 del server whatsmyipaddress.com passando dalla macchinaponte. Per invocarlo andare di `curl -k https://127.0.0.1 -H 'Host:whatsmyipaddress.com"`
+Redirige il traffico della porta locale 3307 verso la 443 del server whatsmyipaddress.com passando dalla macchinaponte.  
+**ATTENZIONE**: la macchina di destinazione è l'indirizzo della macchina di destinazione, visto dalla macchina ponte. Ad esempio se ho mysql sulla macchina 172.1.2.3 alla porta 3306 e voglio accedere da locale a quel db simulando la porta 3310, posso scrivere `ssh -L 3310:localhost:3306 utente@172.1.2.3` perchè localhost in questo caso è l'host locale, visto dalla macchina ponte e quindi è proprio la macchina ponte.
+
+Per invocarlo andare di `curl -k https://127.0.0.1 -H 'Host:whatsmyipaddress.com"`
 
 In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 **Attenzione** non serve aprire la porta 3307 della macchina ponte perchè la 3307 è quella locale della macchina dove si lancia il comando ssh. Sulla macchina ponte ci si passa tramite ssh
