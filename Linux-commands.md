@@ -22,7 +22,7 @@ ServerAliveCountMax 900
 
 Per autenticazione senza password:
 * `pbcopy < ~/.ssh/id_rsa.pub` sulla macchina locale
-* aggiungere a ~/.ssh/authorized_keys la chiave appena copiata. Se il file non esiste, creare la diorectory .ssh e il file authorized_keys
+* aggiungere a ~/.ssh/authorized_keys la chiave appena copiata. Se il file non esiste, creare la directory .ssh e il file authorized_keys
 
 # OSX find process using port
 lsof -n -i4TCP:8100 | grep LISTEN
