@@ -50,6 +50,11 @@ Per MotorK:
 cd /home/drivek/logs/motork-reporting/
 find . -type f -print | grep -i 'motork-reporting.log.2022-' | xargs grep -i 'cosacercare'
 ```
+**GREP su multipli filename**
+Se ad esempio devo vedere se un contenuto era presente sia sui file di novembre che di dicembre, posso fare una cosa del genere (uso | nel grep col backslash):
+```
+find . -type f -print | grep -i 'motork-reporting.log.2023-11-\|motork-reporting.log.2023-12-' | xargs grep -i '00k7S00000gBgFwQAK'
+```
 
 # HTOP #
 
