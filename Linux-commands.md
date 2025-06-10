@@ -113,5 +113,5 @@ In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 * file di fattura sotto lavoro/fatture/prova ```java -jar fatture.jar port=9000```
 
 # Analisi del traffico su un'interfaccia udp
-* recupero dell'interfaccia di rete: ``ìfconfig```
+* recupero dell'interfaccia di rete: ```ifconfig```
 * ```sudo tcpdump -i en0 udp```
