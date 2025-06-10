@@ -111,3 +111,7 @@ In pratica si passa lo header di Host per far capire che indirizzo cerchiamo.
 * [rif 1](https://medium.com/@devkosal/switching-java-jdk-versions-on-macos-80bc868e686a)
 * [rif 2](https://java.tutorials24x7.com/blog/how-to-switch-java-version-on-mac)
 * file di fattura sotto lavoro/fatture/prova ```java -jar fatture.jar port=9000```
+
+# Analisi del traffico su un'interfaccia udp
+* recupero dell'interfaccia di rete: ``ìfconfig```
+* ```sudo tcpdump -i en0 udp```
